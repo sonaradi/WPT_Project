@@ -49,7 +49,9 @@ function StudentLayout() {
             </div>
 
             {/* Selected Student Page */}
-            <Outlet />
+            <main className="student-content">
+                <Outlet />
+            </main>
 
         </div>
     );
